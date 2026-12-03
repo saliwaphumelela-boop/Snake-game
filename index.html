@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#101820">
+</head>
+<body>
+
+  <main class="game">
+    <h1>Snake Game</h1>
+
+    <div class="score">
+      Score: <span id="score">0</span>
+    </div>
+
+    <canvas id="board" width="320" height="320"></canvas>
+
+    <p id="message">Press Start to play</p>
+
+    <button id="start">Start Game</button>
+
+    <div class="controls">
+      <button data-dir="up">▲</button>
+      <div class="middle">
+        <button data-dir="left">◀</button>
+        <button data-dir="down">▼</button>
+        <button data-dir="right">▶</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./service-worker.js");
+}
+</script>
+</body>
+</html>
